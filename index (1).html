@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenLeaf Stationery - 100% Recycled & Refillable Stationery | Shop Sustainable</title>
+    <meta name="description" content="Shop eco-friendly stationery in India. 100% recycled notebooks, refillable pens, compostable packaging. ✓ FSC Certified ✓ Plastic-Free ✓ Carbon-Neutral Shipping">
+    <meta name="keywords" content="eco-friendly stationery, recycled notebooks, refillable pens, sustainable office supplies, compostable packaging, green stationery India">
+    <meta name="author" content="GreenLeaf Stationery">
+    <link rel="canonical" href="https://greenleaf.000webhostapp.com/">
+    
+    <!-- Open Graph for Social Media -->
+    <meta property="og:title" content="GreenLeaf Stationery - 100% Recycled & Refillable">
+    <meta property="og:description" content="Premium eco-friendly stationery for conscious writers. Every purchase plants a tree.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍃</text></svg>">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-green: #2d7a4f;
+            --accent-sage: #7ebc59;
+            --dark-forest: #1b4332;
+            --light-mint: #d8f3dc;
+            --cream-bg: #f8f9fa;
+            --text-dark: #2d3436;
+            --text-light: #636e72;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background: var(--cream-bg);
+        }
+
+        /* Header */
+        header {
+            background: #ffffff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-green);
+        }
+
+        .cart-btn {
+            background: var(--primary-green);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .cart-btn:hover {
+            background: var(--dark-forest);
+        }
+
+        .cart-count {
+            background: white;
+            color: var(--primary-green);
+            padding: 0.1rem 0.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--light-mint), var(--cream-bg));
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: var(--dark-forest);
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero .tagline {
+            font-size: 1.3rem;
+            color: var(--primary-green);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+
+        .cta-btn {
+            background: var(--primary-green);
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-btn:hover {
+            background: var(--dark-forest);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        /* Products Section */
+        .products-section {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: var(--dark-forest);
+            margin-bottom: 3rem;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .eco-badge {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--accent-sage);
+            color: white;
+            padding: 0.3rem 0.7rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .product-icon {
+            font-size: 3rem;
+            text-align: center;
+            margin: 1rem 0;
+        }
+
+        .product-card h3 {
+            color: var(--dark-forest);
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+
+        .product-card p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .price {
+            color: var(--primary-green);
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .add-to-cart {
+            width: 100%;
+            background: var(--primary-green);
+            color: white;
+            padding: 0.8rem;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .add-to-cart:hover {
+            background: var(--dark-forest);
+        }
+
+        /* Features Section */
+        .features-section {
+            background: white;
+            padding: 4rem 2rem;
+        }
+
+        .features-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-box {
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-box h3 {
+            color: var(--dark-forest);
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-box p {
+            color: var(--text-light);
+        }
+
+        /* Impact Section */
+        .impact-section {
+            background: var(--light-mint);
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .impact-stats {
+            max-width: 900px;
+            margin: 2rem auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+        }
+
+        .stat-box {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            color: var(--primary-green);
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+
+        /* About Section */
+        .about-section {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+            text-align: center;
+        }
+
+        .about-section h2 {
+            color: var(--dark-forest);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .about-section p {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-forest);
+            color: white;
+            padding: 3rem 2rem 1rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: var(--accent-sage);
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* Cart Modal */
+        .cart-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.5);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cart-modal.active {
+            display: flex;
+        }
+
+        .cart-content {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-light);
+        }
+
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 1rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .cart-total {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-green);
+            margin: 1.5rem 0;
+            text-align: right;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            background: var(--primary-green);
+            color: white;
+            padding: 1rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .empty-cart {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-light);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text-dark);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero .tagline {
+                font-size: 1.1rem;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .trust-badges {
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">🍃 GreenLeaf</div>
+            <button class="mobile-menu-btn">☰</button>
+            <ul class="nav-links">
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li>
+                    <div class="cart-btn" onclick="toggleCart()">
+                        🛒 Cart <span class="cart-count" id="cartCount">0</span>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>100% Recycled. Fully Refillable.</h1>
+        <p class="tagline">Stationery That Cares</p>
+        <p>Premium eco-friendly stationery for conscious writers, students, and professionals. Every purchase plants a tree. 🌳</p>
+        <a href="#products" class="cta-btn">Shop Sustainable Stationery</a>
+        
+        <div class="trust-badges">
+            <div class="badge">✓ 100% Recycled Materials</div>
+            <div class="badge">✓ FSC Certified</div>
+            <div class="badge">✓ Compostable Packaging</div>
+            <div class="badge">✓ Carbon-Neutral Shipping</div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section">
+        <h2 class="section-title">Our Sustainable Products</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <span class="eco-badge">♻️ Recycled</span>
+                <div class="product-icon">📓</div>
+                <h3>A5 Recycled Notebook</h3>
+                <p>100 pages of premium recycled paper. Perfect for journaling and note-taking.</p>
+                <div class="price">₹149</div>
+                <button class="add-to-cart" onclick="addToCart('A5 Recycled Notebook', 149)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="eco-badge">🌱 Refillable</span>
+                <div class="product-icon">🖊️</div>
+                <h3>Bamboo Refillable Pen</h3>
+                <p>Sustainable bamboo body with replaceable ink cartridges. Smooth writing experience.</p>
+                <div class="price">₹299</div>
+                <button class="add-to-cart" onclick="addToCart('Bamboo Refillable Pen', 299)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="eco-badge">♻️ Recycled</span>
+                <div class="product-icon">📝</div>
+                <h3>Recycled Sticky Notes Set</h3>
+                <p>Eco-friendly sticky notes in 5 colors. 100% recycled paper with plant-based adhesive.</p>
+                <div class="price">₹99</div>
+                <button class="add-to-cart" onclick="addToCart('Recycled Sticky Notes Set', 99)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="eco-badge">🌱 Plantable</span>
+                <div class="product-icon">✏️</div>
+                <h3>Plantable Seed Pencils</h3>
+                <p>Pack of 10 pencils with seeds. Plant them after use to grow herbs and flowers!</p>
+                <div class="price">₹199</div>
+                <button class="add-to-cart" onclick="addToCart('Plantable Seed Pencils (10)', 199)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="eco-badge">🌱 Bamboo</span>
+                <div class="product-icon">📏</div>
+                <h3>Bamboo Ruler Set</h3>
+                <p>15cm and 30cm bamboo rulers. Durable, sustainable alternative to plastic rulers.</p>
+                <div class="price">₹149</div>
+                <button class="add-to-cart" onclick="addToCart('Bamboo Ruler Set', 149)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="eco-badge">🔄 Reusable</span>
+                <div class="product-icon">📱</div>
+                <h3>Reusable Smart Notebook</h3>
+                <p>Write, scan, erase, repeat. Cloud-connected with companion app. Saves paper!</p>
+                <div class="price">₹999</div>
+                <button class="add-to-cart" onclick="addToCart('Reusable Smart Notebook', 999)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="eco-badge">📦 Compostable</span>
+                <div class="product-icon">📁</div>
+                <h3>Compostable File Folders</h3>
+                <p>Pack of 5 biodegradable folders. Keep documents organized sustainably.</p>
+                <div class="price">₹199</div>
+                <button class="add-to-cart" onclick="addToCart('Compostable File Folders (5)', 199)">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <span class="eco-badge">♻️ Recycled</span>
+                <div class="product-icon">🎨</div>
+                <h3>Recycled Sketch Pad A4</h3>
+                <p>50 sheets of quality recycled art paper. Perfect for sketching and drawing.</p>
+                <div class="price">₹299</div>
+                <button class="add-to-cart" onclick="addToCart('Recycled Sketch Pad A4', 299)">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="features-grid">
+            <div class="feature-box">
+                <div class="feature-icon">♻️</div>
+                <h3>100% Recycled Materials</h3>
+                <p>Every product made from post-consumer recycled materials. FSC certified and plastic-free.</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon">🔄</div>
+                <h3>Refillable Systems</h3>
+                <p>Our pens and notebooks are designed for longevity. Replace only what's used, not the whole product.</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon">📦</div>
+                <h3>Compostable Packaging</h3>
+                <p>Zero plastic packaging. All materials are home-compostable or recyclable.</p>
+            </div>
+            <div class="feature-box">
+                <div class="feature-icon">🌳</div>
+                <h3>Tree Planting Program</h3>
+                <p>Every purchase plants a tree. Together we've planted over 10,000 trees across India.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section id="impact" class="impact-section">
+        <h2 class="section-title">Our Environmental Impact</h2>
+        <div class="impact-stats">
+            <div class="stat-box">
+                <div class="stat-number">10,000+</div>
+                <div class="stat-label">Trees Planted</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">250K+</div>
+                <div class="stat-label">Plastic Pens Diverted</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">50 Tons</div>
+                <div class="stat-label">Paper Recycled</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <h2>About GreenLeaf Stationery</h2>
+        <p>GreenLeaf was born from a simple question: Why can't stationery be both premium and planet-friendly?</p>
+        <p>We're on a mission to revolutionize the stationery industry in India by proving that sustainable products don't have to compromise on quality. Every notebook, pen, and accessory we create is designed with the planet in mind.</p>
+        <p>From using 100% recycled materials to implementing refillable systems and compostable packaging, we're committed to reducing waste at every step. And with our tree planting program, every purchase actively contributes to reforestation.</p>
+        <p>Join 15,000+ conscious writers who've made the switch to GreenLeaf. Together, we're writing a greener future. 🌿</p>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>GreenLeaf Stationery</h3>
+                <p>Premium eco-friendly stationery for conscious writers.</p>
+                <p style="margin-top: 1rem;">🌿 100% Recycled | Refillable | Compostable</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#impact">Our Impact</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Customer Support</h3>
+                <ul>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Connect With Us</h3>
+                <ul>
+                    <li><a href="#">📘 Facebook</a></li>
+                    <li><a href="#">📸 Instagram</a></li>
+                    <li><a href="#">🐦 Twitter</a></li>
+                    <li><a href="#">📧 Email: hello@greenleaf.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 GreenLeaf Stationery. All rights reserved. | Made with 💚 in India</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h2>Your Cart</h2>
+                <button class="close-cart" onclick="toggleCart()">✕</button>
+            </div>
+            <div id="cartItems"></div>
+            <div class="cart-total" id="cartTotal">Total: ₹0</div>
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script>
+        let cart = [];
+
+        function addToCart(productName, price) {
+            const existingItem = cart.find(item => item.name === productName);
+            
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cart.push({
+                    name: productName,
+                    price: price,
+                    quantity: 1
+                });
+            }
+            
+            updateCart();
+            showNotification('Added to cart!');
+        }
+
+        function removeFromCart(productName) {
+            cart = cart.filter(item => item.name !== productName);
+            updateCart();
+        }
+
+        function updateCart() {
+            const cartCount = document.getElementById('cartCount');
+            const cartItems = document.getElementById('cartItems');
+            const cartTotal = document.getElementById('cartTotal');
+            
+            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+            cartCount.textContent = totalItems;
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<div class="empty-cart">Your cart is empty</div>';
+                cartTotal.textContent = 'Total: ₹0';
+                return;
+            }
+            
+            let itemsHTML = '';
+            let total = 0;
+            
+            cart.forEach(item => {
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                itemsHTML += `
+                    <div class="cart-item">
+                        <div>
+                            <strong>${item.name}</strong><br>
+                            <small>₹${item.price} × ${item.quantity}</small>
+                        </div>
+                        <div>
+                            <strong>₹${itemTotal}</strong><br>
+                            <button onclick="removeFromCart('${item.name}')" style="background:none;border:none;color:#e74c3c;cursor:pointer;">Remove</button>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            cartItems.innerHTML = itemsHTML;
+            cartTotal.textContent = `Total: ₹${total}`;
+        }
+
+        function toggleCart() {
+            const modal = document.getElementById('cartModal');
+            modal.classList.toggle('active');
+        }
+
+        function checkout() {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+            alert('Thank you for your interest! This is a demo project.\n\nIn a real implementation, this would:\n• Process payment via Razorpay\n• Collect shipping details\n• Send order confirmation\n• Plant trees based on your order\n\n🌿 Together we write a greener future!');
+        }
+
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.textContent = message;
+            notification.style.cssText = `
+                position: fixed;
+                top: 100px;
+                right: 20px;
+                background: var(--primary-green);
+                color: white;
+                padding: 1rem 1.5rem;
+                border-radius: 8px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+                z-index: 3000;
+                animation: slideIn 0.3s ease;
+            `;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'slideOut 0.3s ease';
+                setTimeout(() => notification.remove(), 300);
+            }, 2000);
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Close cart when clicking outside
+        document.getElementById('cartModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                toggleCart();
+            }
+        });
+
+        // Add animation styles
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes slideIn {
+                from { transform: translateX(100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+            @keyframes slideOut {
+                from { transform: translateX(0); opacity: 1; }
+                to { transform: translateX(100%); opacity: 0; }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
